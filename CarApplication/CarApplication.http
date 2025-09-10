@@ -1,0 +1,6 @@
+@CarApplication_HostAddress = http://localhost:5078
+
+GET {{CarApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
